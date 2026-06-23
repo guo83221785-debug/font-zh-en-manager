@@ -1,0 +1,31 @@
+# Build artifacts
+build/
+dist/
+*.spec.bak
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# PyInstaller
+*.manifest
+warn-*.txt
+
+# Runtime data (user-specific)
+font_manager_data.json
+font_manager_error.log
+
+# Release packages (too large)
+release/*.zip
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+Thumbs.db
+Desktop.ini
+
+# Release (exe too large for git)
+release/

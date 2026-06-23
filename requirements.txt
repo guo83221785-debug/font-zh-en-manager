@@ -1,0 +1,2 @@
+fonttools>=4.0
+pypinyin>=0.51.0
